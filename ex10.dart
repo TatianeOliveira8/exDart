@@ -1,5 +1,5 @@
 class Estoque {
-  Map<String, int> produtos = {'Arroz': 10, 'Feijão': 0,'Macarrão': 8};
+  Map<String, int> produtos = {'arroz': 10, 'feijao': 0, 'macarrao': 8};
 
   void adicionarProduto(String nome, int quantidade) {
     produtos[nome] = (produtos[nome] ?? 0) + quantidade;
@@ -38,8 +38,8 @@ class Estoque {
 void main() {
   final estoque = Estoque();
 
-  estoque.adicionarProduto('Leite', 5);
-  estoque.removerQuantidade('Arroz', 3);
-  print('estoque de arroz: ${estoque.consultarEstoque('Arroz')}');
+  estoque.adicionarProduto('leite', 5);
+  estoque.removerQuantidade('arroz', 3);
+  print('estoque de arroz: ${estoque.consultarEstoque('arroz')}');
   print('produto sem estoque: ${estoque.estoqueZero()}');
 }
